@@ -108,7 +108,6 @@ DEFAULT_PARAMS: dict[str, float] = {
     # Opt-in adaptive morning under-temp gating (default 0.0 = v11.5 bit-identical)
     "am_cold_adapt_th": 0.0,
     "am_cold_adapt_p_min": 400.0,
-    "am_cold_d1_oat": 0.0,
 }
 
 
@@ -824,9 +823,18 @@ class SmartMPCPolicy:
         self._off_steps_consec: int = 0
         self._dp_ema: float = 0.0
         self._am_cold_gate: list[float] = [0.0] * max(self.k, 1)
+        self._am_cooldown: list[int] = [0] * max(self.k, 1)
+        self._am_rollback_oat: list[float] = [999.0] * max(self.k, 1)
+        self._am_prev_short: list[float | None] = [None] * max(self.k, 1)
+        self._am_prev_norm: list[float | None] = [None] * max(self.k, 1)
+        self._am_prev_oat: list[float | None] = [None] * max(self.k, 1)
         self._am_cold_sum: list[float] = [0.0] * max(self.k, 1)
+        self._am_oat_sum: list[float] = [0.0] * max(self.k, 1)
         self._am_cold_cnt: list[int] = [0] * max(self.k, 1)
         self._am_cold_updated: list[bool] = [False] * max(self.k, 1)
+        self._am_gate_fired_today: list[bool] = [False] * max(self.k, 1)
+        self._am_rollback_cnt: int = 0
+        self._am_fired_days: int = 0
         self._cur_tts: float = 0.0
         self._d_hat: np.ndarray = np.zeros(max(self.fs.n_zones, 1), dtype=np.float64)
         self._last_water_cmd: float | None = None
@@ -2084,8 +2092,10 @@ class SmartMPCPolicy:
             self._pre_zone_need_h = [None] * max(self.k, 1)
             self._dp_ema = 0.0
             self._am_cold_sum = [0.0] * max(self.k, 1)
+            self._am_oat_sum = [0.0] * max(self.k, 1)
             self._am_cold_cnt = [0] * max(self.k, 1)
             self._am_cold_updated = [False] * max(self.k, 1)
+            self._am_gate_fired_today = [False] * max(self.k, 1)
             self._occ_tracker.on_new_day()
         self._last_hour = hour
         if is_weekend and (comfort_soon or comfort_now or occupied):
@@ -2221,15 +2231,46 @@ class SmartMPCPolicy:
                     sel = self.ahu_zones[ai]
                     if sel.size > 0:
                         self._am_cold_sum[ai] += float(np.mean(np.maximum(0.0, self.comfort_lo - t_obs[sel])))
+                        self._am_oat_sum[ai] += self._outside_air(obs, ai, fallback=oat_bldg)
                         self._am_cold_cnt[ai] += 1
             elif (hour >= self.morning + 1.0) and self._saw_occupant_today:
+                if any(self._am_gate_fired_today) and not all(self._am_cold_updated):
+                    self._am_fired_days += 1
                 for ai in range(self.k):
                     if (not self._am_cold_updated[ai]) and self._am_cold_cnt[ai] >= 4:
                         day_short = self._am_cold_sum[ai] / self._am_cold_cnt[ai]
-                        if day_short > am_th:
-                            self._am_cold_gate[ai] = min(1.0, self._am_cold_gate[ai] + min(1.0, (day_short - am_th) / 0.12))
-                        else:
-                            self._am_cold_gate[ai] = max(0.0, self._am_cold_gate[ai] - 0.35)
+                        oat_am = self._am_oat_sum[ai] / self._am_cold_cnt[ai]
+                        norm_short = day_short / max(self.comfort_lo - oat_am, 5.0)
+                        if self._am_cooldown[ai] > 0:
+                            if (oat_am < self._am_rollback_oat[ai] - 3.0) or (day_short > 2.0 * am_th):
+                                self._am_cooldown[ai] = 0
+                            else:
+                                self._am_cooldown[ai] -= 1
+                        rolled_back = False
+                        if (
+                            self._am_gate_fired_today[ai]
+                            and (day_short > am_th)
+                            and (self._am_prev_oat[ai] is not None)
+                            and (self._am_prev_norm[ai] is not None)
+                            and (self._am_prev_short[ai] is not None)
+                        ):
+                            if oat_am >= self._am_prev_oat[ai] - 3.0:
+                                if (norm_short >= 0.92 * self._am_prev_norm[ai]) and (day_short >= 0.92 * self._am_prev_short[ai]):
+                                    self._am_cold_gate[ai] = 0.0
+                                    self._am_cooldown[ai] = 4
+                                    self._am_rollback_oat[ai] = oat_am
+                                    self._am_rollback_cnt += 1
+                                    rolled_back = True
+                        if not rolled_back:
+                            if day_short > am_th and self._am_cooldown[ai] == 0:
+                                self._am_cold_gate[ai] = min(1.0, self._am_cold_gate[ai] + min(1.0, (day_short - am_th) / 0.15))
+                            elif day_short <= am_th:
+                                self._am_cold_gate[ai] *= 0.85
+                                if self._am_cold_gate[ai] < 0.05:
+                                    self._am_cold_gate[ai] = 0.0
+                        self._am_prev_short[ai] = day_short
+                        self._am_prev_norm[ai] = norm_short
+                        self._am_prev_oat[ai] = oat_am
                         self._am_cold_updated[ai] = True
 
         # Per-AHU latched preheat + quiet boiler tank pre-warm
@@ -2260,14 +2301,12 @@ class SmartMPCPolicy:
                 if use_rollout:
                     pre_b = float(pre_bias_vec[ai]) if ai < len(pre_bias_vec) else 0.0
                     p_cap_ai = 0.0
-                    if am_th > 0.0:
-                        g_eff = self._am_cold_gate[ai]
-                        d1_oat = float(self.p.get("am_cold_d1_oat", 0.0))
-                        if d1_oat > 0.0 and oat_i < d1_oat and float(tm_hat[sel].min()) < self.comfort_lo - 10.0:
-                            g_eff = max(g_eff, 1.0)
-                        if g_eff > 0.05:
+                    if am_th > 0.0 and self._am_cold_gate[ai] > 0.05:
+                        mean_gap_now = float(np.mean(self.comfort_lo - temp[sel]))
+                        if (mean_gap_now > 6.0) or (oat_i < 263.0):
                             p_min = float(self.p.get("am_cold_adapt_p_min", 400.0))
-                            p_cap_ai = float(P_DESIGN * ((p_min / P_DESIGN) ** g_eff))
+                            p_cap_ai = float(P_DESIGN * ((p_min / P_DESIGN) ** self._am_cold_gate[ai]))
+                            self._am_gate_fired_today[ai] = True
                     recheck_now = (tts <= 1.2) or ((self._step_count % 3) == 0)
                     if recheck_now or self._pre_zone_need_h[ai] is None:
                         need_now, n_steps_h, z_need_h = self._needs_rollout_preheat(
