@@ -1,0 +1,34 @@
+# ---- Python / 工具 ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# ---- 运行产物 / 缓存 ----
+tmp/
+logs/
+viz/
+checkpoints/
+pip-*/
+torchinductor_*/
+.acl-recovery/
+
+# ---- 大体积生成数据：仓库里只留清单与配置，二进制按需重生成 ----
+train_data/**/*.npy
+train_data/**/*.pt
+!train_data/diff_physics_lib.pt
+*.npz
+*.pth
+
+# ---- 竞赛数据（第三方 / 不可再分发 / 体积大）----
+neurips-2026-smart-buildings.zip
+kit/
+gk/
+eval_kaggle_aligned/scenarios/
+eval_kaggle_aligned/buildings/
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

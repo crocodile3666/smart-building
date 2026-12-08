@@ -1,0 +1,112 @@
+{
+  "slices": [
+    {
+      "slice": "building_proc_1000__fairbanks__doy015",
+      "building": "building_proc_1000",
+      "station": "fairbanks",
+      "start": "2023-01-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1000__fairbanks__doy015\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1000__fairbanks__doy015"
+    },
+    {
+      "slice": "building_proc_1000__fairbanks__doy195",
+      "building": "building_proc_1000",
+      "station": "fairbanks",
+      "start": "2023-07-14 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1000__fairbanks__doy195\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1000__fairbanks__doy195"
+    },
+    {
+      "slice": "building_proc_1000__phoenix__doy015",
+      "building": "building_proc_1000",
+      "station": "phoenix",
+      "start": "2023-01-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1000__phoenix__doy015\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1000__phoenix__doy015"
+    },
+    {
+      "slice": "building_proc_1000__phoenix__doy195",
+      "building": "building_proc_1000",
+      "station": "phoenix",
+      "start": "2023-07-14 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1000__phoenix__doy195\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1000__phoenix__doy195"
+    },
+    {
+      "slice": "building_proc_1001__fairbanks__doy015",
+      "building": "building_proc_1001",
+      "station": "fairbanks",
+      "start": "2023-01-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1001__fairbanks__doy015\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1001__fairbanks__doy015"
+    },
+    {
+      "slice": "building_proc_1001__fairbanks__doy195",
+      "building": "building_proc_1001",
+      "station": "fairbanks",
+      "start": "2023-07-14 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1001__fairbanks__doy195\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1001__fairbanks__doy195"
+    },
+    {
+      "slice": "building_proc_1001__phoenix__doy015",
+      "building": "building_proc_1001",
+      "station": "phoenix",
+      "start": "2023-01-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1001__phoenix__doy015\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1001__phoenix__doy015"
+    },
+    {
+      "slice": "building_proc_1001__phoenix__doy195",
+      "building": "building_proc_1001",
+      "station": "phoenix",
+      "start": "2023-07-14 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1001__phoenix__doy195\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1001__phoenix__doy195"
+    },
+    {
+      "slice": "building_proc_1006__fairbanks__doy015",
+      "building": "building_proc_1006",
+      "station": "fairbanks",
+      "start": "2023-01-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1006__fairbanks__doy015\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1006__fairbanks__doy015"
+    },
+    {
+      "slice": "building_proc_1006__fairbanks__doy195",
+      "building": "building_proc_1006",
+      "station": "fairbanks",
+      "start": "2023-07-14 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1006__fairbanks__doy195\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1006__fairbanks__doy195"
+    },
+    {
+      "slice": "building_proc_1006__phoenix__doy015",
+      "building": "building_proc_1006",
+      "station": "phoenix",
+      "start": "2023-01-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1006__phoenix__doy015\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1006__phoenix__doy015"
+    },
+    {
+      "slice": "building_proc_1006__phoenix__doy195",
+      "building": "building_proc_1006",
+      "station": "phoenix",
+      "start": "2023-07-14 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1006__phoenix__doy195\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\hl_train_proc\\building_proc_1006__phoenix__doy195"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "policy": "pid",
+  "total_reward": -785.4580569947138,
+  "total_steps": 8640,
+  "avg_reward": -0.09090949733735114,
+  "seconds_per_step": 0.04131405357638887,
+  "runner": "run_parallel.lean"
+}

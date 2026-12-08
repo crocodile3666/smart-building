@@ -1,0 +1,111 @@
+{
+  "split": "holdout_building",
+  "days": 5,
+  "seed": 0,
+  "buildings": [
+    "building_train_8"
+  ],
+  "stations": [
+    "atlanta",
+    "denver",
+    "fairbanks",
+    "phoenix",
+    "singapore"
+  ],
+  "window_starts_doy": [
+    37,
+    207
+  ],
+  "slices": [
+    {
+      "slice": "building_train_8__atlanta__doy037",
+      "building": "building_train_8",
+      "station": "atlanta",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__atlanta__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__atlanta__doy037"
+    },
+    {
+      "slice": "building_train_8__atlanta__doy207",
+      "building": "building_train_8",
+      "station": "atlanta",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__atlanta__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__atlanta__doy207"
+    },
+    {
+      "slice": "building_train_8__denver__doy037",
+      "building": "building_train_8",
+      "station": "denver",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__denver__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__denver__doy037"
+    },
+    {
+      "slice": "building_train_8__denver__doy207",
+      "building": "building_train_8",
+      "station": "denver",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__denver__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__denver__doy207"
+    },
+    {
+      "slice": "building_train_8__fairbanks__doy037",
+      "building": "building_train_8",
+      "station": "fairbanks",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__fairbanks__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__fairbanks__doy037"
+    },
+    {
+      "slice": "building_train_8__fairbanks__doy207",
+      "building": "building_train_8",
+      "station": "fairbanks",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__fairbanks__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__fairbanks__doy207"
+    },
+    {
+      "slice": "building_train_8__phoenix__doy037",
+      "building": "building_train_8",
+      "station": "phoenix",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__phoenix__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__phoenix__doy037"
+    },
+    {
+      "slice": "building_train_8__phoenix__doy207",
+      "building": "building_train_8",
+      "station": "phoenix",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__phoenix__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__phoenix__doy207"
+    },
+    {
+      "slice": "building_train_8__singapore__doy037",
+      "building": "building_train_8",
+      "station": "singapore",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__singapore__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__singapore__doy037"
+    },
+    {
+      "slice": "building_train_8__singapore__doy207",
+      "building": "building_train_8",
+      "station": "singapore",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__singapore__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_building\\building_train_8__singapore__doy207"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "split": "procedural",
+  "days": 5,
+  "seed": 0,
+  "buildings": [
+    "building_proc_1000",
+    "building_proc_1001",
+    "building_proc_1003",
+    "building_proc_1006"
+  ],
+  "stations": [
+    "atlanta",
+    "denver",
+    "fairbanks",
+    "phoenix",
+    "singapore"
+  ],
+  "window_starts_doy": [
+    74
+  ],
+  "slices": [
+    {
+      "slice": "building_proc_1000__atlanta__doy074",
+      "building": "building_proc_1000",
+      "station": "atlanta",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__atlanta__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__atlanta__doy074"
+    },
+    {
+      "slice": "building_proc_1000__denver__doy074",
+      "building": "building_proc_1000",
+      "station": "denver",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__denver__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__denver__doy074"
+    },
+    {
+      "slice": "building_proc_1000__fairbanks__doy074",
+      "building": "building_proc_1000",
+      "station": "fairbanks",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__fairbanks__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__fairbanks__doy074"
+    },
+    {
+      "slice": "building_proc_1000__phoenix__doy074",
+      "building": "building_proc_1000",
+      "station": "phoenix",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__phoenix__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__phoenix__doy074"
+    },
+    {
+      "slice": "building_proc_1000__singapore__doy074",
+      "building": "building_proc_1000",
+      "station": "singapore",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__singapore__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1000__singapore__doy074"
+    },
+    {
+      "slice": "building_proc_1001__atlanta__doy074",
+      "building": "building_proc_1001",
+      "station": "atlanta",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__atlanta__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__atlanta__doy074"
+    },
+    {
+      "slice": "building_proc_1001__denver__doy074",
+      "building": "building_proc_1001",
+      "station": "denver",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__denver__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__denver__doy074"
+    },
+    {
+      "slice": "building_proc_1001__fairbanks__doy074",
+      "building": "building_proc_1001",
+      "station": "fairbanks",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__fairbanks__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__fairbanks__doy074"
+    },
+    {
+      "slice": "building_proc_1001__phoenix__doy074",
+      "building": "building_proc_1001",
+      "station": "phoenix",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__phoenix__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__phoenix__doy074"
+    },
+    {
+      "slice": "building_proc_1001__singapore__doy074",
+      "building": "building_proc_1001",
+      "station": "singapore",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__singapore__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1001__singapore__doy074"
+    },
+    {
+      "slice": "building_proc_1003__atlanta__doy074",
+      "building": "building_proc_1003",
+      "station": "atlanta",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__atlanta__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__atlanta__doy074"
+    },
+    {
+      "slice": "building_proc_1003__denver__doy074",
+      "building": "building_proc_1003",
+      "station": "denver",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__denver__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__denver__doy074"
+    },
+    {
+      "slice": "building_proc_1003__fairbanks__doy074",
+      "building": "building_proc_1003",
+      "station": "fairbanks",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__fairbanks__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__fairbanks__doy074"
+    },
+    {
+      "slice": "building_proc_1003__phoenix__doy074",
+      "building": "building_proc_1003",
+      "station": "phoenix",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__phoenix__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__phoenix__doy074"
+    },
+    {
+      "slice": "building_proc_1003__singapore__doy074",
+      "building": "building_proc_1003",
+      "station": "singapore",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__singapore__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1003__singapore__doy074"
+    },
+    {
+      "slice": "building_proc_1006__atlanta__doy074",
+      "building": "building_proc_1006",
+      "station": "atlanta",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__atlanta__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__atlanta__doy074"
+    },
+    {
+      "slice": "building_proc_1006__denver__doy074",
+      "building": "building_proc_1006",
+      "station": "denver",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__denver__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__denver__doy074"
+    },
+    {
+      "slice": "building_proc_1006__fairbanks__doy074",
+      "building": "building_proc_1006",
+      "station": "fairbanks",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__fairbanks__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__fairbanks__doy074"
+    },
+    {
+      "slice": "building_proc_1006__phoenix__doy074",
+      "building": "building_proc_1006",
+      "station": "phoenix",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__phoenix__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__phoenix__doy074"
+    },
+    {
+      "slice": "building_proc_1006__singapore__doy074",
+      "building": "building_proc_1006",
+      "station": "singapore",
+      "start": "2023-03-15 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__singapore__doy074\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\procedural\\building_proc_1006__singapore__doy074"
+    }
+  ]
+}

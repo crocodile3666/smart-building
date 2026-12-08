@@ -1,0 +1,25 @@
+name: bldg_pm_val_4101
+seed: 4550
+floor_plan:
+  width: 372
+  height: 294
+  num_floors: 4
+  min_room_size: 30
+  max_room_size: 41
+  building_shape: composite
+  shape_ratio: 0.3186578129936306
+  composite_coverage: 0.7971425251262502
+  composite_style: architectural
+ahu:
+  num_ahus: 6
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 4
+materials:
+  exterior_cv_conductivity: 0.4746
+  exterior_cv_density: 377.9861
+  interior_mass_cv_density: 12.2064
+  interior_wall_cv_conductivity: 0.5679
+  interior_wall_cv_density: 225.4772
+  exterior_cv_heat_capacity: 915.3412

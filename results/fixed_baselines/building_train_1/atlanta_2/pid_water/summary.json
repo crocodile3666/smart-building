@@ -1,0 +1,8 @@
+{
+  "policy": "pid_water",
+  "total_reward": -212.35393881262098,
+  "total_steps": 8640,
+  "avg_reward": -0.024578002177386687,
+  "seconds_per_step": 0.07963443179398147,
+  "runner": "run_parallel.lean"
+}

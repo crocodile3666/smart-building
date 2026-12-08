@@ -1,0 +1,8 @@
+{
+  "policy": "bang_bang",
+  "total_reward": -2324.182931084186,
+  "total_steps": 8640,
+  "avg_reward": -0.26900265406066964,
+  "seconds_per_step": 0.08105990960648148,
+  "runner": "run_parallel.lean"
+}

@@ -1,0 +1,8 @@
+{
+  "policy": "fixed_setpoint",
+  "total_reward": -226.93047759297406,
+  "total_steps": 8640,
+  "avg_reward": -0.026265101573260886,
+  "seconds_per_step": 0.03880596849537039,
+  "runner": "run_parallel.lean"
+}

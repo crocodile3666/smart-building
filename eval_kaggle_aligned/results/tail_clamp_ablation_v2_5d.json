@@ -1,0 +1,443 @@
+{
+  "summary": {
+    "v11_1": {
+      "shipped_6_mean_tot": 0.00598750854542063,
+      "shipped_6_mean_comf": 7.007554382734445e-05,
+      "shipped_6_mean_ec": 0.005917432993078873,
+      "multiseed_3_mean_tot": 0.006945259867985374,
+      "multiseed_3_mean_comf": 0.0009495585563866543,
+      "multiseed_3_mean_ec": 0.005995701308756912,
+      "all_9_mean_tot": 0.006306758986275546,
+      "total_fp": 159
+    },
+    "v11_2a_bgveto": {
+      "shipped_6_mean_tot": 0.006001073762307122,
+      "shipped_6_mean_comf": 6.616326211536676e-05,
+      "shipped_6_mean_ec": 0.005934910492902353,
+      "multiseed_3_mean_tot": 0.006237275048400719,
+      "multiseed_3_mean_comf": 0.0002317135167452337,
+      "multiseed_3_mean_ec": 0.0060055615323226135,
+      "all_9_mean_tot": 0.006079807524338321,
+      "total_fp": 56
+    },
+    "v11_2b_bgveto_conftail": {
+      "shipped_6_mean_tot": 0.00607418695170736,
+      "shipped_6_mean_comf": 6.753425505952826e-05,
+      "shipped_6_mean_ec": 0.006006652695574989,
+      "multiseed_3_mean_tot": 0.006302868288440987,
+      "multiseed_3_mean_comf": 0.00022697700043061592,
+      "multiseed_3_mean_ec": 0.006075891296751015,
+      "all_9_mean_tot": 0.006150414063951903,
+      "total_fp": 47
+    },
+    "v11_2c_bgveto_conftail_occ2": {
+      "shipped_6_mean_tot": 0.006090992901730866,
+      "shipped_6_mean_comf": 6.753583829172004e-05,
+      "shipped_6_mean_ec": 0.00602345706761441,
+      "multiseed_3_mean_tot": 0.006313438489299491,
+      "multiseed_3_mean_comf": 0.00022457475534383276,
+      "multiseed_3_mean_ec": 0.006088863734103482,
+      "all_9_mean_tot": 0.006165141430920407,
+      "total_fp": 47
+    }
+  },
+  "rows": [
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.012259600822643633,
+      "comf": 0.00012802486038639908,
+      "ec": 0.012131575914900165,
+      "pm_prec": 99.39476471478287,
+      "pm_recall": 81.05873642645606,
+      "fp": 40
+    },
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.012377606398270775,
+      "comf": 1.0852425674758118e-05,
+      "ec": 0.012366753969852463,
+      "pm_prec": 100.0,
+      "pm_recall": 90.39980256663377,
+      "fp": 0
+    },
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.004700478773773082,
+      "comf": 2.4370219868454042e-05,
+      "ec": 0.004676108563594934,
+      "pm_prec": 100.0,
+      "pm_recall": 68.9252916356416,
+      "fp": 0
+    },
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0016627688236541063,
+      "comf": 3.715872912626614e-05,
+      "ec": 0.0016256100987589494,
+      "pm_prec": 100.0,
+      "pm_recall": 65.492871938589,
+      "fp": 0
+    },
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.0030846608700004353,
+      "comf": 0.0001445067197401783,
+      "ec": 0.0029401541387617087,
+      "pm_prec": 99.91488044571693,
+      "pm_recall": 69.56896551724138,
+      "fp": 11
+    },
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.0018399355841817548,
+      "comf": 7.554030816801106e-05,
+      "ec": 0.001764395272605018,
+      "pm_prec": 99.93518593534797,
+      "pm_recall": 66.46012931034483,
+      "fp": 8
+    },
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3001/atlanta_1@seed=99999",
+      "suite": "multiseed_fluct",
+      "tot": 0.004005651141455423,
+      "comf": 0.0010653088216478314,
+      "ec": 0.002940342320386357,
+      "pm_prec": 99.72207747090499,
+      "pm_recall": 64.93609320212646,
+      "fp": 32
+    },
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3001/atlanta_1@seed=42424",
+      "suite": "multiseed_fluct",
+      "tot": 0.003369249367258615,
+      "comf": 0.0004538776433511531,
+      "ec": 0.002915371727564588,
+      "pm_prec": 99.68985035279522,
+      "pm_recall": 71.22597086034014,
+      "fp": 40
+    },
+    {
+      "variant": "v11_1",
+      "scenario": "bldg_shp_3010/fairbanks_8@seed=12345",
+      "suite": "multiseed_fluct",
+      "tot": 0.013460879095242085,
+      "comf": 0.0013294892041609786,
+      "ec": 0.012131389878319795,
+      "pm_prec": 99.60249858035208,
+      "pm_recall": 85.332036000973,
+      "fp": 28
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.01229993016146788,
+      "comf": 0.00010404371526405497,
+      "ec": 0.01219588642938107,
+      "pm_prec": 100.0,
+      "pm_recall": 76.33267522211254,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.012417061927812433,
+      "comf": 1.1267871201331063e-05,
+      "ec": 0.012405794033030468,
+      "pm_prec": 100.0,
+      "pm_recall": 88.7339585389931,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.004701622061141582,
+      "comf": 2.4370219868454042e-05,
+      "ec": 0.00467725184785094,
+      "pm_prec": 100.0,
+      "pm_recall": 68.75155125341276,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0016627688236541063,
+      "comf": 3.715872912626614e-05,
+      "ec": 0.0016256100987589494,
+      "pm_prec": 100.0,
+      "pm_recall": 65.492871938589,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.0030851240155849763,
+      "comf": 0.00014459872906408334,
+      "ec": 0.0029405252757876785,
+      "pm_prec": 99.9369731347987,
+      "pm_recall": 68.3459051724138,
+      "fp": 8
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.0018399355841817548,
+      "comf": 7.554030816801106e-05,
+      "ec": 0.001764395272605018,
+      "pm_prec": 99.93503857084856,
+      "pm_recall": 66.30926724137932,
+      "fp": 8
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3001/atlanta_1@seed=99999",
+      "suite": "multiseed_fluct",
+      "tot": 0.00308933333180903,
+      "comf": 0.00014714855458599626,
+      "ec": 0.002942184768552478,
+      "pm_prec": 100.0,
+      "pm_recall": 64.88519398258116,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3001/atlanta_1@seed=42424",
+      "suite": "multiseed_fluct",
+      "tot": 0.0033755128204979376,
+      "comf": 0.00045429963684632895,
+      "ec": 0.0029212131874292997,
+      "pm_prec": 99.68289202473443,
+      "pm_recall": 69.65819068195668,
+      "fp": 40
+    },
+    {
+      "variant": "v11_2a_bgveto",
+      "scenario": "bldg_shp_3010/fairbanks_8@seed=12345",
+      "suite": "multiseed_fluct",
+      "tot": 0.01224697899289519,
+      "comf": 9.369235880337594e-05,
+      "ec": 0.012153286640986064,
+      "pm_prec": 100.0,
+      "pm_recall": 82.96035027973728,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.012578148319961555,
+      "comf": 0.00011398215166209978,
+      "ec": 0.012464166173829436,
+      "pm_prec": 100.0,
+      "pm_recall": 68.4106614017769,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.012427235438857072,
+      "comf": 1.1448119458445185e-05,
+      "ec": 0.012415787318410965,
+      "pm_prec": 100.0,
+      "pm_recall": 87.6974333662389,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.004760881875376476,
+      "comf": 2.428700686818293e-05,
+      "ec": 0.0047365948623337255,
+      "pm_prec": 100.0,
+      "pm_recall": 61.90948953421031,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0016783614832093009,
+      "comf": 3.653375461927529e-05,
+      "ec": 0.0016418277325788515,
+      "pm_prec": 100.0,
+      "pm_recall": 64.20129158035823,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.0031062591389854786,
+      "comf": 0.0001410404068492236,
+      "ec": 0.0029652187212195727,
+      "pm_prec": 100.0,
+      "pm_recall": 60.92672413793103,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.0018942354538542836,
+      "comf": 7.791409089994279e-05,
+      "ec": 0.0018163213650773794,
+      "pm_prec": 99.92436418644228,
+      "pm_recall": 56.94504310344828,
+      "fp": 8
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3001/atlanta_1@seed=99999",
+      "suite": "multiseed_fluct",
+      "tot": 0.0031117622000238045,
+      "comf": 0.00014673432071321695,
+      "ec": 0.002965027870967686,
+      "pm_prec": 100.0,
+      "pm_recall": 58.686800135731254,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3001/atlanta_1@seed=42424",
+      "suite": "multiseed_fluct",
+      "tot": 0.003392032888627404,
+      "comf": 0.0004390068137280891,
+      "ec": 0.0029530260809729598,
+      "pm_prec": 99.6472184531886,
+      "pm_recall": 61.027089911916235,
+      "fp": 39
+    },
+    {
+      "variant": "v11_2b_bgveto_conftail",
+      "scenario": "bldg_shp_3010/fairbanks_8@seed=12345",
+      "suite": "multiseed_fluct",
+      "tot": 0.012404809776671754,
+      "comf": 9.518986685054169e-05,
+      "ec": 0.012309619938312397,
+      "pm_prec": 100.0,
+      "pm_recall": 78.87375334468499,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.012644514945956567,
+      "comf": 0.0001144822114243264,
+      "ec": 0.012530032728940967,
+      "pm_prec": 100.0,
+      "pm_recall": 68.4106614017769,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.012435669695292341,
+      "comf": 1.0654670279516649e-05,
+      "ec": 0.012425015042438939,
+      "pm_prec": 100.0,
+      "pm_recall": 87.62339585389931,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.004774534664122459,
+      "comf": 2.441803218723079e-05,
+      "ec": 0.004750116649184847,
+      "pm_prec": 100.0,
+      "pm_recall": 61.90948953421031,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0016783715536197027,
+      "comf": 3.6532746433219184e-05,
+      "ec": 0.001641838811226788,
+      "pm_prec": 100.0,
+      "pm_recall": 64.20129158035823,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.0031186310975398453,
+      "comf": 0.00014121327852608442,
+      "ec": 0.0029774178088175385,
+      "pm_prec": 100.0,
+      "pm_recall": 58.841594827586206,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.0018942354538542836,
+      "comf": 7.791409089994279e-05,
+      "ec": 0.0018163213650773794,
+      "pm_prec": 99.92436418644228,
+      "pm_recall": 56.94504310344828,
+      "fp": 8
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3001/atlanta_1@seed=99999",
+      "suite": "multiseed_fluct",
+      "tot": 0.003114409884134754,
+      "comf": 0.00014697290412487492,
+      "ec": 0.0029674369708421466,
+      "pm_prec": 100.0,
+      "pm_recall": 58.686800135731254,
+      "fp": 0
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3001/atlanta_1@seed=42424",
+      "suite": "multiseed_fluct",
+      "tot": 0.0033969279665244457,
+      "comf": 0.0004374069438267244,
+      "ec": 0.0029595210272600507,
+      "pm_prec": 99.6472184531886,
+      "pm_recall": 61.027089911916235,
+      "fp": 39
+    },
+    {
+      "variant": "v11_2c_bgveto_conftail_occ2",
+      "scenario": "bldg_shp_3010/fairbanks_8@seed=12345",
+      "suite": "multiseed_fluct",
+      "tot": 0.012428977617239273,
+      "comf": 8.934441807989895e-05,
+      "ec": 0.012339633204208247,
+      "pm_prec": 100.0,
+      "pm_recall": 78.35076623692532,
+      "fp": 0
+    }
+  ],
+  "wall_sec": 393.8783518
+}

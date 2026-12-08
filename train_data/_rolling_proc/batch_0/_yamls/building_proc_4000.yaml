@@ -1,0 +1,25 @@
+name: building_proc_4000
+seed: 4000
+floor_plan:
+  width: 414
+  height: 243
+  num_floors: 3
+  min_room_size: 34
+  max_room_size: 49
+  building_shape: composite
+  shape_ratio: 0.3664171844641177
+  composite_coverage: 0.7413039256865344
+  composite_style: architectural
+ahu:
+  num_ahus: 6
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 1
+materials:
+  exterior_cv_conductivity: 0.2117
+  exterior_cv_density: 439.9182
+  interior_mass_cv_density: 10.5422
+  interior_wall_cv_conductivity: 0.5147
+  interior_wall_cv_density: 555.045
+  exterior_cv_heat_capacity: 980.9231

@@ -1,0 +1,25 @@
+name: bldg_pm_tr_4002
+seed: 4020
+floor_plan:
+  width: 476
+  height: 286
+  num_floors: 4
+  min_room_size: 29
+  max_room_size: 44
+  building_shape: composite
+  shape_ratio: 0.38788356491666953
+  composite_coverage: 0.7420930858090461
+  composite_style: architectural
+ahu:
+  num_ahus: 7
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 1
+materials:
+  exterior_cv_conductivity: 0.4335
+  exterior_cv_density: 861.9406
+  interior_mass_cv_density: 25.6384
+  interior_wall_cv_conductivity: 0.5635
+  interior_wall_cv_density: 328.2429
+  exterior_cv_heat_capacity: 991.3706

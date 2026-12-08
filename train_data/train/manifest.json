@@ -1,0 +1,701 @@
+{
+  "split": "train",
+  "days": 5,
+  "seed": 0,
+  "buildings": [
+    "building_train_1",
+    "building_train_2",
+    "building_train_4",
+    "building_train_5",
+    "building_train_7"
+  ],
+  "stations": [
+    "atlanta",
+    "denver",
+    "fairbanks",
+    "phoenix",
+    "singapore"
+  ],
+  "window_starts_doy": [
+    25,
+    138,
+    234
+  ],
+  "slices": [
+    {
+      "slice": "building_train_1__atlanta__doy025",
+      "building": "building_train_1",
+      "station": "atlanta",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__atlanta__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__atlanta__doy025"
+    },
+    {
+      "slice": "building_train_1__atlanta__doy138",
+      "building": "building_train_1",
+      "station": "atlanta",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__atlanta__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__atlanta__doy138"
+    },
+    {
+      "slice": "building_train_1__atlanta__doy234",
+      "building": "building_train_1",
+      "station": "atlanta",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__atlanta__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__atlanta__doy234"
+    },
+    {
+      "slice": "building_train_1__denver__doy025",
+      "building": "building_train_1",
+      "station": "denver",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__denver__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__denver__doy025"
+    },
+    {
+      "slice": "building_train_1__denver__doy138",
+      "building": "building_train_1",
+      "station": "denver",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__denver__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__denver__doy138"
+    },
+    {
+      "slice": "building_train_1__denver__doy234",
+      "building": "building_train_1",
+      "station": "denver",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__denver__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__denver__doy234"
+    },
+    {
+      "slice": "building_train_1__fairbanks__doy025",
+      "building": "building_train_1",
+      "station": "fairbanks",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__fairbanks__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__fairbanks__doy025"
+    },
+    {
+      "slice": "building_train_1__fairbanks__doy138",
+      "building": "building_train_1",
+      "station": "fairbanks",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__fairbanks__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__fairbanks__doy138"
+    },
+    {
+      "slice": "building_train_1__fairbanks__doy234",
+      "building": "building_train_1",
+      "station": "fairbanks",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__fairbanks__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__fairbanks__doy234"
+    },
+    {
+      "slice": "building_train_1__phoenix__doy025",
+      "building": "building_train_1",
+      "station": "phoenix",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__phoenix__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__phoenix__doy025"
+    },
+    {
+      "slice": "building_train_1__phoenix__doy138",
+      "building": "building_train_1",
+      "station": "phoenix",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__phoenix__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__phoenix__doy138"
+    },
+    {
+      "slice": "building_train_1__phoenix__doy234",
+      "building": "building_train_1",
+      "station": "phoenix",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__phoenix__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__phoenix__doy234"
+    },
+    {
+      "slice": "building_train_1__singapore__doy025",
+      "building": "building_train_1",
+      "station": "singapore",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__singapore__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__singapore__doy025"
+    },
+    {
+      "slice": "building_train_1__singapore__doy138",
+      "building": "building_train_1",
+      "station": "singapore",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__singapore__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__singapore__doy138"
+    },
+    {
+      "slice": "building_train_1__singapore__doy234",
+      "building": "building_train_1",
+      "station": "singapore",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_1__singapore__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_1__singapore__doy234"
+    },
+    {
+      "slice": "building_train_2__atlanta__doy025",
+      "building": "building_train_2",
+      "station": "atlanta",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__atlanta__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__atlanta__doy025"
+    },
+    {
+      "slice": "building_train_2__atlanta__doy138",
+      "building": "building_train_2",
+      "station": "atlanta",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__atlanta__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__atlanta__doy138"
+    },
+    {
+      "slice": "building_train_2__atlanta__doy234",
+      "building": "building_train_2",
+      "station": "atlanta",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__atlanta__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__atlanta__doy234"
+    },
+    {
+      "slice": "building_train_2__denver__doy025",
+      "building": "building_train_2",
+      "station": "denver",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__denver__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__denver__doy025"
+    },
+    {
+      "slice": "building_train_2__denver__doy138",
+      "building": "building_train_2",
+      "station": "denver",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__denver__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__denver__doy138"
+    },
+    {
+      "slice": "building_train_2__denver__doy234",
+      "building": "building_train_2",
+      "station": "denver",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__denver__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__denver__doy234"
+    },
+    {
+      "slice": "building_train_2__fairbanks__doy025",
+      "building": "building_train_2",
+      "station": "fairbanks",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__fairbanks__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__fairbanks__doy025"
+    },
+    {
+      "slice": "building_train_2__fairbanks__doy138",
+      "building": "building_train_2",
+      "station": "fairbanks",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__fairbanks__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__fairbanks__doy138"
+    },
+    {
+      "slice": "building_train_2__fairbanks__doy234",
+      "building": "building_train_2",
+      "station": "fairbanks",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__fairbanks__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__fairbanks__doy234"
+    },
+    {
+      "slice": "building_train_2__phoenix__doy025",
+      "building": "building_train_2",
+      "station": "phoenix",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__phoenix__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__phoenix__doy025"
+    },
+    {
+      "slice": "building_train_2__phoenix__doy138",
+      "building": "building_train_2",
+      "station": "phoenix",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__phoenix__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__phoenix__doy138"
+    },
+    {
+      "slice": "building_train_2__phoenix__doy234",
+      "building": "building_train_2",
+      "station": "phoenix",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__phoenix__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__phoenix__doy234"
+    },
+    {
+      "slice": "building_train_2__singapore__doy025",
+      "building": "building_train_2",
+      "station": "singapore",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__singapore__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__singapore__doy025"
+    },
+    {
+      "slice": "building_train_2__singapore__doy138",
+      "building": "building_train_2",
+      "station": "singapore",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__singapore__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__singapore__doy138"
+    },
+    {
+      "slice": "building_train_2__singapore__doy234",
+      "building": "building_train_2",
+      "station": "singapore",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_2__singapore__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_2__singapore__doy234"
+    },
+    {
+      "slice": "building_train_4__atlanta__doy025",
+      "building": "building_train_4",
+      "station": "atlanta",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__atlanta__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__atlanta__doy025"
+    },
+    {
+      "slice": "building_train_4__atlanta__doy138",
+      "building": "building_train_4",
+      "station": "atlanta",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__atlanta__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__atlanta__doy138"
+    },
+    {
+      "slice": "building_train_4__atlanta__doy234",
+      "building": "building_train_4",
+      "station": "atlanta",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__atlanta__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__atlanta__doy234"
+    },
+    {
+      "slice": "building_train_4__denver__doy025",
+      "building": "building_train_4",
+      "station": "denver",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__denver__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__denver__doy025"
+    },
+    {
+      "slice": "building_train_4__denver__doy138",
+      "building": "building_train_4",
+      "station": "denver",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__denver__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__denver__doy138"
+    },
+    {
+      "slice": "building_train_4__denver__doy234",
+      "building": "building_train_4",
+      "station": "denver",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__denver__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__denver__doy234"
+    },
+    {
+      "slice": "building_train_4__fairbanks__doy025",
+      "building": "building_train_4",
+      "station": "fairbanks",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__fairbanks__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__fairbanks__doy025"
+    },
+    {
+      "slice": "building_train_4__fairbanks__doy138",
+      "building": "building_train_4",
+      "station": "fairbanks",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__fairbanks__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__fairbanks__doy138"
+    },
+    {
+      "slice": "building_train_4__fairbanks__doy234",
+      "building": "building_train_4",
+      "station": "fairbanks",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__fairbanks__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__fairbanks__doy234"
+    },
+    {
+      "slice": "building_train_4__phoenix__doy025",
+      "building": "building_train_4",
+      "station": "phoenix",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__phoenix__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__phoenix__doy025"
+    },
+    {
+      "slice": "building_train_4__phoenix__doy138",
+      "building": "building_train_4",
+      "station": "phoenix",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__phoenix__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__phoenix__doy138"
+    },
+    {
+      "slice": "building_train_4__phoenix__doy234",
+      "building": "building_train_4",
+      "station": "phoenix",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__phoenix__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__phoenix__doy234"
+    },
+    {
+      "slice": "building_train_4__singapore__doy025",
+      "building": "building_train_4",
+      "station": "singapore",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__singapore__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__singapore__doy025"
+    },
+    {
+      "slice": "building_train_4__singapore__doy138",
+      "building": "building_train_4",
+      "station": "singapore",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__singapore__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__singapore__doy138"
+    },
+    {
+      "slice": "building_train_4__singapore__doy234",
+      "building": "building_train_4",
+      "station": "singapore",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_4__singapore__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_4__singapore__doy234"
+    },
+    {
+      "slice": "building_train_5__atlanta__doy025",
+      "building": "building_train_5",
+      "station": "atlanta",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__atlanta__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__atlanta__doy025"
+    },
+    {
+      "slice": "building_train_5__atlanta__doy138",
+      "building": "building_train_5",
+      "station": "atlanta",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__atlanta__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__atlanta__doy138"
+    },
+    {
+      "slice": "building_train_5__atlanta__doy234",
+      "building": "building_train_5",
+      "station": "atlanta",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__atlanta__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__atlanta__doy234"
+    },
+    {
+      "slice": "building_train_5__denver__doy025",
+      "building": "building_train_5",
+      "station": "denver",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__denver__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__denver__doy025"
+    },
+    {
+      "slice": "building_train_5__denver__doy138",
+      "building": "building_train_5",
+      "station": "denver",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__denver__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__denver__doy138"
+    },
+    {
+      "slice": "building_train_5__denver__doy234",
+      "building": "building_train_5",
+      "station": "denver",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__denver__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__denver__doy234"
+    },
+    {
+      "slice": "building_train_5__fairbanks__doy025",
+      "building": "building_train_5",
+      "station": "fairbanks",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__fairbanks__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__fairbanks__doy025"
+    },
+    {
+      "slice": "building_train_5__fairbanks__doy138",
+      "building": "building_train_5",
+      "station": "fairbanks",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__fairbanks__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__fairbanks__doy138"
+    },
+    {
+      "slice": "building_train_5__fairbanks__doy234",
+      "building": "building_train_5",
+      "station": "fairbanks",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__fairbanks__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__fairbanks__doy234"
+    },
+    {
+      "slice": "building_train_5__phoenix__doy025",
+      "building": "building_train_5",
+      "station": "phoenix",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__phoenix__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__phoenix__doy025"
+    },
+    {
+      "slice": "building_train_5__phoenix__doy138",
+      "building": "building_train_5",
+      "station": "phoenix",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__phoenix__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__phoenix__doy138"
+    },
+    {
+      "slice": "building_train_5__phoenix__doy234",
+      "building": "building_train_5",
+      "station": "phoenix",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__phoenix__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__phoenix__doy234"
+    },
+    {
+      "slice": "building_train_5__singapore__doy025",
+      "building": "building_train_5",
+      "station": "singapore",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__singapore__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__singapore__doy025"
+    },
+    {
+      "slice": "building_train_5__singapore__doy138",
+      "building": "building_train_5",
+      "station": "singapore",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__singapore__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__singapore__doy138"
+    },
+    {
+      "slice": "building_train_5__singapore__doy234",
+      "building": "building_train_5",
+      "station": "singapore",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_5__singapore__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_5__singapore__doy234"
+    },
+    {
+      "slice": "building_train_7__atlanta__doy025",
+      "building": "building_train_7",
+      "station": "atlanta",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__atlanta__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__atlanta__doy025"
+    },
+    {
+      "slice": "building_train_7__atlanta__doy138",
+      "building": "building_train_7",
+      "station": "atlanta",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__atlanta__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__atlanta__doy138"
+    },
+    {
+      "slice": "building_train_7__atlanta__doy234",
+      "building": "building_train_7",
+      "station": "atlanta",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__atlanta__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__atlanta__doy234"
+    },
+    {
+      "slice": "building_train_7__denver__doy025",
+      "building": "building_train_7",
+      "station": "denver",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__denver__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__denver__doy025"
+    },
+    {
+      "slice": "building_train_7__denver__doy138",
+      "building": "building_train_7",
+      "station": "denver",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__denver__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__denver__doy138"
+    },
+    {
+      "slice": "building_train_7__denver__doy234",
+      "building": "building_train_7",
+      "station": "denver",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__denver__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__denver__doy234"
+    },
+    {
+      "slice": "building_train_7__fairbanks__doy025",
+      "building": "building_train_7",
+      "station": "fairbanks",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__fairbanks__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__fairbanks__doy025"
+    },
+    {
+      "slice": "building_train_7__fairbanks__doy138",
+      "building": "building_train_7",
+      "station": "fairbanks",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__fairbanks__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__fairbanks__doy138"
+    },
+    {
+      "slice": "building_train_7__fairbanks__doy234",
+      "building": "building_train_7",
+      "station": "fairbanks",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__fairbanks__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__fairbanks__doy234"
+    },
+    {
+      "slice": "building_train_7__phoenix__doy025",
+      "building": "building_train_7",
+      "station": "phoenix",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__phoenix__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__phoenix__doy025"
+    },
+    {
+      "slice": "building_train_7__phoenix__doy138",
+      "building": "building_train_7",
+      "station": "phoenix",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__phoenix__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__phoenix__doy138"
+    },
+    {
+      "slice": "building_train_7__phoenix__doy234",
+      "building": "building_train_7",
+      "station": "phoenix",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__phoenix__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__phoenix__doy234"
+    },
+    {
+      "slice": "building_train_7__singapore__doy025",
+      "building": "building_train_7",
+      "station": "singapore",
+      "start": "2023-01-25 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__singapore__doy025\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__singapore__doy025"
+    },
+    {
+      "slice": "building_train_7__singapore__doy138",
+      "building": "building_train_7",
+      "station": "singapore",
+      "start": "2023-05-18 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__singapore__doy138\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__singapore__doy138"
+    },
+    {
+      "slice": "building_train_7__singapore__doy234",
+      "building": "building_train_7",
+      "station": "singapore",
+      "start": "2023-08-22 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\train\\building_train_7__singapore__doy234\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\train\\building_train_7__singapore__doy234"
+    }
+  ]
+}

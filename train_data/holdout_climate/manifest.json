@@ -1,0 +1,111 @@
+{
+  "split": "holdout_climate",
+  "days": 5,
+  "seed": 0,
+  "buildings": [
+    "building_train_1",
+    "building_train_2",
+    "building_train_4",
+    "building_train_5",
+    "building_train_7"
+  ],
+  "stations": [
+    "minneapolis"
+  ],
+  "window_starts_doy": [
+    37,
+    207
+  ],
+  "slices": [
+    {
+      "slice": "building_train_1__minneapolis__doy037",
+      "building": "building_train_1",
+      "station": "minneapolis",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_1__minneapolis__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_1__minneapolis__doy037"
+    },
+    {
+      "slice": "building_train_1__minneapolis__doy207",
+      "building": "building_train_1",
+      "station": "minneapolis",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_1__minneapolis__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_1__minneapolis__doy207"
+    },
+    {
+      "slice": "building_train_2__minneapolis__doy037",
+      "building": "building_train_2",
+      "station": "minneapolis",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_2__minneapolis__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_2__minneapolis__doy037"
+    },
+    {
+      "slice": "building_train_2__minneapolis__doy207",
+      "building": "building_train_2",
+      "station": "minneapolis",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_2__minneapolis__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_2__minneapolis__doy207"
+    },
+    {
+      "slice": "building_train_4__minneapolis__doy037",
+      "building": "building_train_4",
+      "station": "minneapolis",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_4__minneapolis__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_4__minneapolis__doy037"
+    },
+    {
+      "slice": "building_train_4__minneapolis__doy207",
+      "building": "building_train_4",
+      "station": "minneapolis",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_4__minneapolis__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_4__minneapolis__doy207"
+    },
+    {
+      "slice": "building_train_5__minneapolis__doy037",
+      "building": "building_train_5",
+      "station": "minneapolis",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_5__minneapolis__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_5__minneapolis__doy037"
+    },
+    {
+      "slice": "building_train_5__minneapolis__doy207",
+      "building": "building_train_5",
+      "station": "minneapolis",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_5__minneapolis__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_5__minneapolis__doy207"
+    },
+    {
+      "slice": "building_train_7__minneapolis__doy037",
+      "building": "building_train_7",
+      "station": "minneapolis",
+      "start": "2023-02-06 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_7__minneapolis__doy037\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_7__minneapolis__doy037"
+    },
+    {
+      "slice": "building_train_7__minneapolis__doy207",
+      "building": "building_train_7",
+      "station": "minneapolis",
+      "start": "2023-07-26 06:00",
+      "days": 5,
+      "gin": "D:\\smart-building\\train_data\\holdout_climate\\building_train_7__minneapolis__doy207\\config.gin",
+      "dir": "D:\\smart-building\\train_data\\holdout_climate\\building_train_7__minneapolis__doy207"
+    }
+  ]
+}

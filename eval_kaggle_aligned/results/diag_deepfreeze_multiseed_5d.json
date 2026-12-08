@@ -1,0 +1,396 @@
+{
+  "scenarios": [
+    {
+      "label": "fairbanks_1_df",
+      "group": "deep_freeze",
+      "scenario": "bldg_def_2000/fairbanks_1",
+      "seed_override": null,
+      "n_zones": 34,
+      "wall_s": 658.1,
+      "v10_1": {
+        "tot": 0.06380895499435914,
+        "comf": 0.0008627231420332749,
+        "ec": 0.0629462317935476
+      },
+      "v11_1": {
+        "tot": 0.061244183741412904,
+        "comf": 0.0018732451664647944,
+        "ec": 0.059370938652363134,
+        "comf_am_06_09": 0.0012192732946913526,
+        "comf_mid_09_13": 0.0001605200077074187,
+        "comf_pm_13_19": 0.00024138493618162713,
+        "comf_other": 0.0002520669278843949,
+        "sat_reheat_pct": 6.790883892824145,
+        "sat_damper_pct": 14.528795811518325,
+        "boiler_low_water_pct": 7.329842931937173,
+        "min_occ_zone_temp_K": 291.12,
+        "ahu_on_occ_pct": 100.0,
+        "pm_prec": 97.87100814026299,
+        "pm_recall": 58.255683935892655,
+        "tp": 1563,
+        "fp": 34,
+        "fn": 1120,
+        "fp_comf_total": 0.0002092746121334033,
+        "top_fp_events": [
+          {
+            "day": 20230104,
+            "zone": "VAV_25",
+            "first_hr": 13.75,
+            "last_hr": 14.92,
+            "n_steps": 15,
+            "min_T_z": 292.67,
+            "min_tot_occ": 7.0,
+            "est_comf_contrib": 0.00010581972349894191,
+            "k_occ_est": 2,
+            "dep_count": 2
+          },
+          {
+            "day": 20230103,
+            "zone": "VAV_28",
+            "first_hr": 14.33,
+            "last_hr": 14.75,
+            "n_steps": 6,
+            "min_T_z": 292.28,
+            "min_tot_occ": 12.0,
+            "est_comf_contrib": 5.249336531655358e-05,
+            "k_occ_est": 2,
+            "dep_count": 2
+          },
+          {
+            "day": 20230103,
+            "zone": "VAV_25",
+            "first_hr": 14.08,
+            "last_hr": 15.08,
+            "n_steps": 13,
+            "min_T_z": 293.33,
+            "min_tot_occ": 8.0,
+            "est_comf_contrib": 5.096152331790779e-05,
+            "k_occ_est": 2,
+            "dep_count": 2
+          }
+        ]
+      },
+      "oracle_pm_4k6k": {
+        "tot": 0.08816069502451379,
+        "comf": 0.02991395642324774,
+        "ec": 0.058246738544536734
+      },
+      "lb_uniform_hvac": {
+        "ok": true,
+        "score": 0.050182375838175614,
+        "comf": 0.004226554419885513,
+        "ec": 0.04595582141829009
+      },
+      "lb_god_hvac": {
+        "ok": true,
+        "score": 0.0471065295892006,
+        "comf": 0.005294636764694123,
+        "ec": 0.04181189282450648
+      }
+    },
+    {
+      "label": "minneapolis_1_df",
+      "group": "deep_freeze",
+      "scenario": "bldg_def_2002/minneapolis_1",
+      "seed_override": null,
+      "n_zones": 49,
+      "wall_s": 837.7,
+      "v10_1": {
+        "tot": 0.027573526314679637,
+        "comf": 0.0002067385605989121,
+        "ec": 0.027366787822829773
+      },
+      "v11_1": {
+        "tot": 0.02466292598801374,
+        "comf": 0.0002979533993922463,
+        "ec": 0.0243649725055123,
+        "comf_am_06_09": 5.744114828303282e-05,
+        "comf_mid_09_13": 3.4292453359583425e-05,
+        "comf_pm_13_19": 0.00016621379735624946,
+        "comf_other": 4.000600039338072e-05,
+        "sat_reheat_pct": 0.608394301116673,
+        "sat_damper_pct": 4.8363496341933,
+        "boiler_low_water_pct": 75.28301886792453,
+        "min_occ_zone_temp_K": 292.6,
+        "ahu_on_occ_pct": 95.9622641509434,
+        "pm_prec": 99.23887587822014,
+        "pm_recall": 68.32840634238109,
+        "tp": 5085,
+        "fp": 39,
+        "fn": 2357,
+        "fp_comf_total": 0.00013023028536446443,
+        "top_fp_events": [
+          {
+            "day": 20230112,
+            "zone": "VAV_20",
+            "first_hr": 13.75,
+            "last_hr": 15.17,
+            "n_steps": 18,
+            "min_T_z": 292.83,
+            "min_tot_occ": 6.0,
+            "est_comf_contrib": 0.00013023028536446443,
+            "k_occ_est": 1,
+            "dep_count": 1
+          },
+          {
+            "day": 20230109,
+            "zone": "VAV_13",
+            "first_hr": 13.75,
+            "last_hr": 13.92,
+            "n_steps": 3,
+            "min_T_z": 294.09,
+            "min_tot_occ": 11.0,
+            "est_comf_contrib": 0.0,
+            "k_occ_est": 1,
+            "dep_count": 1
+          },
+          {
+            "day": 20230110,
+            "zone": "VAV_47",
+            "first_hr": 13.33,
+            "last_hr": 13.67,
+            "n_steps": 5,
+            "min_T_z": 295.57,
+            "min_tot_occ": 25.0,
+            "est_comf_contrib": 0.0,
+            "k_occ_est": 1,
+            "dep_count": 1
+          },
+          {
+            "day": 20230112,
+            "zone": "VAV_12",
+            "first_hr": 13.58,
+            "last_hr": 14.58,
+            "n_steps": 13,
+            "min_T_z": 294.47,
+            "min_tot_occ": 12.0,
+            "est_comf_contrib": 0.0,
+            "k_occ_est": 1,
+            "dep_count": 1
+          }
+        ]
+      },
+      "oracle_pm_4k6k": {
+        "tot": 0.05122233671653602,
+        "comf": 0.0276370969921789,
+        "ec": 0.02358523974087096
+      },
+      "lb_uniform_hvac": {
+        "ok": true,
+        "score": 0.01817127399363533,
+        "comf": 0.0012652116083673828,
+        "ec": 0.016906062385267942
+      },
+      "lb_god_hvac": {
+        "ok": true,
+        "score": 0.013823193886495676,
+        "comf": 0.0003407312206586717,
+        "ec": 0.013482462665837004
+      }
+    },
+    {
+      "label": "atlanta_seed_99999",
+      "group": "multiseed_fluct",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "seed_override": 99999,
+      "n_zones": 94,
+      "wall_s": 1076.0,
+      "v10_1": {
+        "tot": 0.0032706153994190067,
+        "comf": 0.0001255983220633007,
+        "ec": 0.0031450170811068473
+      },
+      "v11_1": {
+        "tot": 0.004005651141455423,
+        "comf": 0.0010653088216478314,
+        "ec": 0.002940342320386357,
+        "comf_am_06_09": 5.35342799075048e-05,
+        "comf_mid_09_13": 8.716461921546663e-06,
+        "comf_pm_13_19": 0.0009294621845420653,
+        "comf_other": 7.359589527671537e-05,
+        "sat_reheat_pct": 0.0,
+        "sat_damper_pct": 0.5220811728946898,
+        "boiler_low_water_pct": 99.32773109243698,
+        "min_occ_zone_temp_K": 292.25,
+        "ahu_on_occ_pct": 97.29411764705883,
+        "pm_prec": 99.72207747090499,
+        "pm_recall": 64.87372167919091,
+        "tp": 11482,
+        "fp": 32,
+        "fn": 6217,
+        "fp_comf_total": 0.0009181792897070022,
+        "top_fp_events": [
+          {
+            "day": 20230123,
+            "zone": "VAV_63",
+            "first_hr": 15.5,
+            "last_hr": 18.08,
+            "n_steps": 32,
+            "min_T_z": 293.0,
+            "min_tot_occ": 1.0,
+            "est_comf_contrib": 0.0009181792897070021,
+            "k_occ_est": 2,
+            "dep_count": 2
+          }
+        ]
+      },
+      "oracle_pm_4k6k": {
+        "tot": 0.01837606290626152,
+        "comf": 0.015512938793854498,
+        "ec": 0.002863124070833389
+      },
+      "lb_uniform_hvac": {
+        "ok": true,
+        "score": 0.0018157841471366132,
+        "comf": 1.3794344720163248e-06,
+        "ec": 0.0018144047126645968
+      },
+      "lb_god_hvac": {
+        "ok": true,
+        "score": 0.0014401243065844183,
+        "comf": 0.0,
+        "ec": 0.0014401243065844183
+      }
+    },
+    {
+      "label": "atlanta_seed_42424",
+      "group": "multiseed_fluct",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "seed_override": 42424,
+      "n_zones": 94,
+      "wall_s": 1078.4,
+      "v10_1": {
+        "tot": 0.003372153560808834,
+        "comf": 0.0002309181766763402,
+        "ec": 0.003141235378101957
+      },
+      "v11_1": {
+        "tot": 0.003369249367258615,
+        "comf": 0.0004538776433511531,
+        "ec": 0.002915371727564588,
+        "comf_am_06_09": 8.328280332638844e-05,
+        "comf_mid_09_13": 6.31688758277941e-06,
+        "comf_pm_13_19": 0.0002912563828422776,
+        "comf_other": 7.302156959970793e-05,
+        "sat_reheat_pct": 0.0,
+        "sat_damper_pct": 0.4682971654767795,
+        "boiler_low_water_pct": 99.33554817275747,
+        "min_occ_zone_temp_K": 291.8,
+        "ahu_on_occ_pct": 92.69102990033223,
+        "pm_prec": 99.68985035279522,
+        "pm_recall": 71.18259328977965,
+        "tp": 12857,
+        "fp": 40,
+        "fn": 5205,
+        "fp_comf_total": 0.00028423528698655993,
+        "top_fp_events": [
+          {
+            "day": 20230123,
+            "zone": "VAV_32",
+            "first_hr": 13.83,
+            "last_hr": 17.08,
+            "n_steps": 40,
+            "min_T_z": 292.68,
+            "min_tot_occ": 6.0,
+            "est_comf_contrib": 0.00028423528698655993,
+            "k_occ_est": 2,
+            "dep_count": 2
+          }
+        ]
+      },
+      "oracle_pm_4k6k": {
+        "tot": 0.020069756898252914,
+        "comf": 0.017228668993327558,
+        "ec": 0.002841087878257183
+      },
+      "lb_uniform_hvac": {
+        "ok": true,
+        "score": 0.0018322960949314333,
+        "comf": 1.379434472013443e-06,
+        "ec": 0.00183091666045942
+      },
+      "lb_god_hvac": {
+        "ok": true,
+        "score": 0.0014955485431625076,
+        "comf": 0.0,
+        "ec": 0.0014955485431625076
+      }
+    },
+    {
+      "label": "fairbanks_seed_12345",
+      "group": "multiseed_fluct",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "seed_override": 12345,
+      "n_zones": 48,
+      "wall_s": 633.9,
+      "v10_1": {
+        "tot": 0.013931664107601844,
+        "comf": 0.0001485815277862438,
+        "ec": 0.013783082590404474
+      },
+      "v11_1": {
+        "tot": 0.013460879095242085,
+        "comf": 0.0013294892041609786,
+        "ec": 0.012131389878319795,
+        "comf_am_06_09": 3.0393431672308672e-05,
+        "comf_mid_09_13": 2.0861794771083928e-07,
+        "comf_pm_13_19": 0.0012367851545059237,
+        "comf_other": 6.210200003503511e-05,
+        "sat_reheat_pct": 0.003687315634218289,
+        "sat_damper_pct": 0.42035398230088494,
+        "boiler_low_water_pct": 98.23008849557522,
+        "min_occ_zone_temp_K": 291.23,
+        "ahu_on_occ_pct": 92.0,
+        "pm_prec": 99.60249858035208,
+        "pm_recall": 84.87781272683281,
+        "tp": 7016,
+        "fp": 28,
+        "fn": 1250,
+        "fp_comf_total": 0.0011192776121502978,
+        "top_fp_events": [
+          {
+            "day": 20231026,
+            "zone": "VAV_3",
+            "first_hr": 14.25,
+            "last_hr": 16.08,
+            "n_steps": 23,
+            "min_T_z": 291.23,
+            "min_tot_occ": 2.0,
+            "est_comf_contrib": 0.0011192776121502978,
+            "k_occ_est": 1,
+            "dep_count": 1
+          },
+          {
+            "day": 20231025,
+            "zone": "VAV_11",
+            "first_hr": 13.67,
+            "last_hr": 14.0,
+            "n_steps": 5,
+            "min_T_z": 296.03,
+            "min_tot_occ": 24.0,
+            "est_comf_contrib": 0.0,
+            "k_occ_est": 1,
+            "dep_count": 1
+          }
+        ]
+      },
+      "oracle_pm_4k6k": {
+        "tot": 0.03880473521227638,
+        "comf": 0.026861853266925924,
+        "ec": 0.011942881895703174
+      },
+      "lb_uniform_hvac": {
+        "ok": true,
+        "score": 0.011237370274076092,
+        "comf": 4.596254149308059e-05,
+        "ec": 0.01119140773258301
+      },
+      "lb_god_hvac": {
+        "ok": true,
+        "score": 0.008055853887091341,
+        "comf": 1.2731305981665004e-05,
+        "ec": 0.008043122581109676
+      }
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "summary": {
+    "v11_2": {
+      "shipped_6_mean_tot": 0.00646398892267615,
+      "shipped_6_mean_comf": 7.213364980903019e-05,
+      "shipped_6_mean_ec": 0.00639185526949236,
+      "stress_2_mean_tot": 0.041754420442238274,
+      "all_8_mean_tot": 0.01528659680256668,
+      "mean_ms_step": 5.617676032986828,
+      "max_ms_step": 11.704366041667905,
+      "total_nan": 0
+    },
+    "A_occ_lag_kink": {
+      "shipped_6_mean_tot": 0.00646398892267615,
+      "shipped_6_mean_comf": 7.213364980903019e-05,
+      "shipped_6_mean_ec": 0.00639185526949236,
+      "stress_2_mean_tot": 0.041754420442238274,
+      "all_8_mean_tot": 0.01528659680256668,
+      "mean_ms_step": 5.285138480910155,
+      "max_ms_step": 10.7709474305649,
+      "total_nan": 0
+    },
+    "B1_tsp_1k": {
+      "shipped_6_mean_tot": 0.0064561679662894535,
+      "shipped_6_mean_comf": 7.138909971666452e-05,
+      "shipped_6_mean_ec": 0.006384778866593106,
+      "stress_2_mean_tot": 0.041771656438342894,
+      "all_8_mean_tot": 0.015285040084302813,
+      "mean_ms_step": 11.797106206592881,
+      "max_ms_step": 24.061517916675257,
+      "total_nan": 0
+    },
+    "B2_tsp_1k_no_am_econ": {
+      "shipped_6_mean_tot": 0.006467242405079996,
+      "shipped_6_mean_comf": 7.475610463570012e-05,
+      "shipped_6_mean_ec": 0.006392486300416108,
+      "stress_2_mean_tot": 0.041771656438342894,
+      "all_8_mean_tot": 0.015293345913395722,
+      "mean_ms_step": 11.77974717881693,
+      "max_ms_step": 25.81241916665754,
+      "total_nan": 0
+    },
+    "C_nonlatch_preheat_075": {
+      "shipped_6_mean_tot": 0.006463984851434277,
+      "shipped_6_mean_comf": 7.213366349699847e-05,
+      "shipped_6_mean_ec": 0.006391851187060334,
+      "stress_2_mean_tot": 0.041939046684476324,
+      "all_8_mean_tot": 0.015332750309694788,
+      "mean_ms_step": 4.715354704862307,
+      "max_ms_step": 9.655520902766865,
+      "total_nan": 0
+    },
+    "D_holiday_p36": {
+      "shipped_6_mean_tot": 0.00646398892267615,
+      "shipped_6_mean_comf": 7.213364980903019e-05,
+      "shipped_6_mean_ec": 0.00639185526949236,
+      "stress_2_mean_tot": 0.041772808582552695,
+      "all_8_mean_tot": 0.015291193837645285,
+      "mean_ms_step": 4.144871362844309,
+      "max_ms_step": 8.23735854168035,
+      "total_nan": 0
+    }
+  },
+  "qualifying_factors": [],
+  "combo_params": {},
+  "rows": [
+    {
+      "variant": "v11_2",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.013205335039492639,
+      "comf": 9.66301500168735e-05,
+      "ec": 0.013108704902260793,
+      "ms_step": 2.602430833325621,
+      "nan": 0
+    },
+    {
+      "variant": "v11_2",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.013312469899796673,
+      "comf": 7.757540638143226e-06,
+      "ec": 0.013304712332772195,
+      "ms_step": 4.010282708340658,
+      "nan": 0
+    },
+    {
+      "variant": "v11_2",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.005061875682278899,
+      "comf": 2.806490170052337e-05,
+      "ec": 0.005033810772810182,
+      "ms_step": 4.230539861124624,
+      "nan": 0
+    },
+    {
+      "variant": "v11_2",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0018984158641210847,
+      "comf": 3.099589999436603e-05,
+      "ec": 0.0018674199655348879,
+      "ms_step": 4.804942013896607,
+      "nan": 0
+    },
+    {
+      "variant": "v11_2",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.0032510263021120205,
+      "comf": 0.00018232969992330555,
+      "ec": 0.0030686966060683354,
+      "ms_step": 11.704366041667905,
+      "nan": 0
+    },
+    {
+      "variant": "v11_2",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.002054810748255578,
+      "comf": 8.70237065809694e-05,
+      "ec": 0.0019677870375077577,
+      "ms_step": 10.70257986111566,
+      "nan": 0
+    },
+    {
+      "variant": "v11_2",
+      "scenario": "bldg_def_2000/fairbanks_1",
+      "suite": "stress_2",
+      "tot": 0.06287509678335887,
+      "comf": 0.0010260437670629107,
+      "ec": 0.06184905314797009,
+      "ms_step": 2.4081620833265385,
+      "nan": 0
+    },
+    {
+      "variant": "v11_2",
+      "scenario": "bldg_def_2002/singapore_4",
+      "suite": "stress_2",
+      "tot": 0.020633744101117676,
+      "comf": 2.5397922731187348e-05,
+      "ec": 0.020608346140846463,
+      "ms_step": 4.478104861097007,
+      "nan": 0
+    },
+    {
+      "variant": "A_occ_lag_kink",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.013205335039492639,
+      "comf": 9.66301500168735e-05,
+      "ec": 0.013108704902260793,
+      "ms_step": 2.4264265277988923,
+      "nan": 0
+    },
+    {
+      "variant": "A_occ_lag_kink",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.013312469899796673,
+      "comf": 7.757540638143226e-06,
+      "ec": 0.013304712332772195,
+      "ms_step": 4.044418263908432,
+      "nan": 0
+    },
+    {
+      "variant": "A_occ_lag_kink",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.005061875682278899,
+      "comf": 2.806490170052337e-05,
+      "ec": 0.005033810772810182,
+      "ms_step": 3.8105451388863307,
+      "nan": 0
+    },
+    {
+      "variant": "A_occ_lag_kink",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0018984158641210847,
+      "comf": 3.099589999436603e-05,
+      "ec": 0.0018674199655348879,
+      "ms_step": 4.80783284722482,
+      "nan": 0
+    },
+    {
+      "variant": "A_occ_lag_kink",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.0032510263021120205,
+      "comf": 0.00018232969992330555,
+      "ec": 0.0030686966060683354,
+      "ms_step": 10.7709474305649,
+      "nan": 0
+    },
+    {
+      "variant": "A_occ_lag_kink",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.002054810748255578,
+      "comf": 8.70237065809694e-05,
+      "ec": 0.0019677870375077577,
+      "ms_step": 10.331355833340517,
+      "nan": 0
+    },
+    {
+      "variant": "A_occ_lag_kink",
+      "scenario": "bldg_def_2000/fairbanks_1",
+      "suite": "stress_2",
+      "tot": 0.06287509678335887,
+      "comf": 0.0010260437670629107,
+      "ec": 0.06184905314797009,
+      "ms_step": 2.186907291662818,
+      "nan": 0
+    },
+    {
+      "variant": "A_occ_lag_kink",
+      "scenario": "bldg_def_2002/singapore_4",
+      "suite": "stress_2",
+      "tot": 0.020633744101117676,
+      "comf": 2.5397922731187348e-05,
+      "ec": 0.020608346140846463,
+      "ms_step": 3.9026745138945294,
+      "nan": 0
+    },
+    {
+      "variant": "B1_tsp_1k",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.013205335039492639,
+      "comf": 9.66301500168735e-05,
+      "ec": 0.013108704902260793,
+      "ms_step": 2.9182902083202102,
+      "nan": 0
+    },
+    {
+      "variant": "B1_tsp_1k",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.013312835242120652,
+      "comf": 7.770660142215984e-06,
+      "ec": 0.013305064586586195,
+      "ms_step": 12.825771736109775,
+      "nan": 0
+    },
+    {
+      "variant": "B1_tsp_1k",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.00506188811666814,
+      "comf": 2.8067478876732103e-05,
+      "ec": 0.005033820624270855,
+      "ms_step": 6.181168402777833,
+      "nan": 0
+    },
+    {
+      "variant": "B1_tsp_1k",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.001868811129851464,
+      "comf": 2.8291184400208e-05,
+      "ec": 0.0018405199410396252,
+      "ms_step": 12.540265625014829,
+      "nan": 0
+    },
+    {
+      "variant": "B1_tsp_1k",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.003242380249422341,
+      "comf": 0.00017958053236043269,
+      "ec": 0.003062799722554504,
+      "ms_step": 22.239429236073722,
+      "nan": 0
+    },
+    {
+      "variant": "B1_tsp_1k",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.0020457580201814884,
+      "comf": 8.799459250352485e-05,
+      "ec": 0.0019577634228466604,
+      "ms_step": 24.061517916675257,
+      "nan": 0
+    },
+    {
+      "variant": "B1_tsp_1k",
+      "scenario": "bldg_def_2000/fairbanks_1",
+      "suite": "stress_2",
+      "tot": 0.06287509678335887,
+      "comf": 0.0010260437670629107,
+      "ec": 0.06184905314797009,
+      "ms_step": 1.993316458331012,
+      "nan": 0
+    },
+    {
+      "variant": "B1_tsp_1k",
+      "scenario": "bldg_def_2002/singapore_4",
+      "suite": "stress_2",
+      "tot": 0.02066821609332692,
+      "comf": 2.4677391618486884e-05,
+      "ec": 0.02064353874774596,
+      "ms_step": 11.617090069440414,
+      "nan": 0
+    },
+    {
+      "variant": "B2_tsp_1k_no_am_econ",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.013205335039492639,
+      "comf": 9.66301500168735e-05,
+      "ec": 0.013108704902260793,
+      "ms_step": 2.5210010416603583,
+      "nan": 0
+    },
+    {
+      "variant": "B2_tsp_1k_no_am_econ",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.013312835242120652,
+      "comf": 7.770660142215984e-06,
+      "ec": 0.013305064586586195,
+      "ms_step": 11.340618611106695,
+      "nan": 0
+    },
+    {
+      "variant": "B2_tsp_1k_no_am_econ",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.00506188811666814,
+      "comf": 2.8067478876732103e-05,
+      "ec": 0.005033820624270855,
+      "ms_step": 5.62093388888406,
+      "nan": 0
+    },
+    {
+      "variant": "B2_tsp_1k_no_am_econ",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0019471994907689805,
+      "comf": 3.2264942284948956e-05,
+      "ec": 0.0019149345410692643,
+      "ms_step": 13.050552152774092,
+      "nan": 0
+    },
+    {
+      "variant": "B2_tsp_1k_no_am_econ",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.003242380249422341,
+      "comf": 0.00017958053236043269,
+      "ec": 0.003062799722554504,
+      "ms_step": 22.203997777786654,
+      "nan": 0
+    },
+    {
+      "variant": "B2_tsp_1k_no_am_econ",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.002033816292007234,
+      "comf": 0.00010422286413299746,
+      "ec": 0.0019295934257550257,
+      "ms_step": 25.81241916665754,
+      "nan": 0
+    },
+    {
+      "variant": "B2_tsp_1k_no_am_econ",
+      "scenario": "bldg_def_2000/fairbanks_1",
+      "suite": "stress_2",
+      "tot": 0.06287509678335887,
+      "comf": 0.0010260437670629107,
+      "ec": 0.06184905314797009,
+      "ms_step": 2.002748402793486,
+      "nan": 0
+    },
+    {
+      "variant": "B2_tsp_1k_no_am_econ",
+      "scenario": "bldg_def_2002/singapore_4",
+      "suite": "stress_2",
+      "tot": 0.02066821609332692,
+      "comf": 2.4677391618486884e-05,
+      "ec": 0.02064353874774596,
+      "ms_step": 11.685706388872555,
+      "nan": 0
+    },
+    {
+      "variant": "C_nonlatch_preheat_075",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.013205313666023559,
+      "comf": 9.66302211818615e-05,
+      "ec": 0.013108683475014309,
+      "ms_step": 2.315309583336026,
+      "nan": 0
+    },
+    {
+      "variant": "C_nonlatch_preheat_075",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.013312469899796673,
+      "comf": 7.757540638143226e-06,
+      "ec": 0.013304712332772195,
+      "ms_step": 3.399754166666627,
+      "nan": 0
+    },
+    {
+      "variant": "C_nonlatch_preheat_075",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.005061872628296745,
+      "comf": 2.806491266334513e-05,
+      "ec": 0.005033807705464518,
+      "ms_step": 3.609757569440338,
+      "nan": 0
+    },
+    {
+      "variant": "C_nonlatch_preheat_075",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0018984158641210847,
+      "comf": 3.099589999436603e-05,
+      "ec": 0.0018674199655348879,
+      "ms_step": 3.992487638889012,
+      "nan": 0
+    },
+    {
+      "variant": "C_nonlatch_preheat_075",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.0032510263021120205,
+      "comf": 0.00018232969992330555,
+      "ec": 0.0030686966060683354,
+      "ms_step": 9.655520902766865,
+      "nan": 0
+    },
+    {
+      "variant": "C_nonlatch_preheat_075",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.002054810748255578,
+      "comf": 8.70237065809694e-05,
+      "ec": 0.0019677870375077577,
+      "ms_step": 8.733995972226516,
+      "nan": 0
+    },
+    {
+      "variant": "C_nonlatch_preheat_075",
+      "scenario": "bldg_def_2000/fairbanks_1",
+      "suite": "stress_2",
+      "tot": 0.06324716703149735,
+      "comf": 0.0009786661547210452,
+      "ec": 0.06226850083210993,
+      "ms_step": 2.4246440277933186,
+      "nan": 0
+    },
+    {
+      "variant": "C_nonlatch_preheat_075",
+      "scenario": "bldg_def_2002/singapore_4",
+      "suite": "stress_2",
+      "tot": 0.020630926337455297,
+      "comf": 2.5662373358770196e-05,
+      "ec": 0.020605263967299836,
+      "ms_step": 3.59136777777975,
+      "nan": 0
+    },
+    {
+      "variant": "D_holiday_p36",
+      "scenario": "bldg_shp_3010/fairbanks_8",
+      "suite": "shipped_scale",
+      "tot": 0.013205335039492639,
+      "comf": 9.66301500168735e-05,
+      "ec": 0.013108704902260793,
+      "ms_step": 2.2021998611105826,
+      "nan": 0
+    },
+    {
+      "variant": "D_holiday_p36",
+      "scenario": "bldg_shp_3010/phoenix_6",
+      "suite": "shipped_scale",
+      "tot": 0.013312469899796673,
+      "comf": 7.757540638143226e-06,
+      "ec": 0.013304712332772195,
+      "ms_step": 3.4082735416632204,
+      "nan": 0
+    },
+    {
+      "variant": "D_holiday_p36",
+      "scenario": "bldg_shp_3000/minneapolis_8",
+      "suite": "shipped_scale",
+      "tot": 0.005061875682278899,
+      "comf": 2.806490170052337e-05,
+      "ec": 0.005033810772810182,
+      "ms_step": 3.5547203472282893,
+      "nan": 0
+    },
+    {
+      "variant": "D_holiday_p36",
+      "scenario": "bldg_shp_3000/denver_5",
+      "suite": "shipped_scale",
+      "tot": 0.0018984158641210847,
+      "comf": 3.099589999436603e-05,
+      "ec": 0.0018674199655348879,
+      "ms_step": 3.7741213194389425,
+      "nan": 0
+    },
+    {
+      "variant": "D_holiday_p36",
+      "scenario": "bldg_shp_3001/atlanta_1",
+      "suite": "shipped_scale",
+      "tot": 0.0032510263021120205,
+      "comf": 0.00018232969992330555,
+      "ec": 0.0030686966060683354,
+      "ms_step": 8.23735854168035,
+      "nan": 0
+    },
+    {
+      "variant": "D_holiday_p36",
+      "scenario": "bldg_shp_3001/minneapolis_5",
+      "suite": "shipped_scale",
+      "tot": 0.002054810748255578,
+      "comf": 8.70237065809694e-05,
+      "ec": 0.0019677870375077577,
+      "ms_step": 7.370431805551586,
+      "nan": 0
+    },
+    {
+      "variant": "D_holiday_p36",
+      "scenario": "bldg_def_2000/fairbanks_1",
+      "suite": "stress_2",
+      "tot": 0.06291187306398771,
+      "comf": 0.0010024682961627222,
+      "ec": 0.061909404666932635,
+      "ms_step": 1.6293810416534091,
+      "nan": 0
+    },
+    {
+      "variant": "D_holiday_p36",
+      "scenario": "bldg_def_2002/singapore_4",
+      "suite": "stress_2",
+      "tot": 0.020633744101117676,
+      "comf": 2.5397922731187348e-05,
+      "ec": 0.020608346140846463,
+      "ms_step": 2.9824844444280845,
+      "nan": 0
+    }
+  ],
+  "wall_sec": 847.3987131000004
+}
